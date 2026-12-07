@@ -5,7 +5,7 @@ Live SEO data via the [DataForSEO MCP server](https://github.com/dataforseo/mcp-
 ## Prerequisites
 
 - [Claude SEO](https://github.com/AgriciDaniel/claude-seo) installed
-- Node.js 20+
+- Node.js 22+
 - [DataForSEO account](https://app.dataforseo.com/register) with API credentials
 
 ## Installation
@@ -134,7 +134,7 @@ When installed, other Claude SEO skills automatically detect DataForSEO availabi
 ### MCP server not connecting
 
 1. Check credentials: `cat ~/.claude.json | grep DATAFORSEO`
-2. Test manually: `npx -y dataforseo-mcp-server`
+2. Test manually: `npx -y dataforseo-mcp-server@2.8.10` (the version the skills are written for)
 3. Re-run installer: `./extensions/dataforseo/install.sh`
 
 ### API errors
